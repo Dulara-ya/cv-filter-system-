@@ -1,0 +1,5 @@
+{
+  "name": "CV Smart Filter",
+  "description": "A CV filtering and scoring system using Gemini AI. Features user upload, admin dashboard, keyword configuration, and WhatsApp integration.",
+  "requestFramePermissions": []
+}
